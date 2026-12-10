@@ -1,0 +1,1374 @@
+{
+ "test_b2_01_cta_is_link_only_when_link_exists": {
+  "with_link": {
+   "lines": [
+    "Welcome to the Wagtail Bakery!",
+    "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+    "Learn more about Wagtail",
+    "Our most excellent bread",
+    "There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby."
+   ],
+   "links": [
+    [
+     "Learn more about Wagtail",
+     "/about/"
+    ]
+   ]
+  },
+  "without_link": {
+   "lines": [
+    "Welcome to the Wagtail Bakery!",
+    "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+    "Learn more about Wagtail",
+    "Our most excellent bread",
+    "There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby."
+   ],
+   "links": []
+  }
+ },
+ "test_b2_02_promo_area_needs_at_least_one_of_three": {
+  "all_three": {
+   "imgs": [
+    [
+     "200",
+     "200"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "430",
+     "210"
+    ],
+    [
+     "430",
+     "210"
+    ],
+    [
+     "430",
+     "210"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ]
+   ],
+   "lines": [
+    "Welcome to the Wagtail Bakery!",
+    "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+    "Learn more about Wagtail",
+    "Our most excellent bread",
+    "There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby.",
+    "Breads",
+    "Anadama",
+    "Anpan",
+    "Appam",
+    "Arepa",
+    "Bread is a staple food prepared from a dough of flour and water, usually by baking. Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of agriculture.",
+    "Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be leavened by processes such as reliance on naturally occurring sourdough microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing.",
+    "Locations",
+    "Hof",
+    "Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa …",
+    "Reykjavik",
+    "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o …",
+    "Vik",
+    "Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow …",
+    "Blog",
+    "Tracking Wild Yeast",
+    "Bread and Circuses",
+    "The Great Icelandic Baking Show",
+    "The Joy of (Baking) Soda",
+    "The Greatest Thing Since Sliced Bread",
+    "Desserts with Benefits"
+   ]
+  },
+  "image_only": {
+   "imgs": [
+    [
+     "200",
+     "200"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "430",
+     "210"
+    ],
+    [
+     "430",
+     "210"
+    ],
+    [
+     "430",
+     "210"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ]
+   ],
+   "lines": [
+    "Welcome to the Wagtail Bakery!",
+    "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+    "Learn more about Wagtail",
+    "Breads",
+    "Anadama",
+    "Anpan",
+    "Appam",
+    "Arepa",
+    "Bread is a staple food prepared from a dough of flour and water, usually by baking. Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of agriculture.",
+    "Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be leavened by processes such as reliance on naturally occurring sourdough microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing.",
+    "Locations",
+    "Hof",
+    "Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa …",
+    "Reykjavik",
+    "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o …",
+    "Vik",
+    "Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow …",
+    "Blog",
+    "Tracking Wild Yeast",
+    "Bread and Circuses",
+    "The Great Icelandic Baking Show",
+    "The Joy of (Baking) Soda",
+    "The Greatest Thing Since Sliced Bread",
+    "Desserts with Benefits"
+   ]
+  },
+  "none": {
+   "imgs": [
+    [
+     "180",
+     "140"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "430",
+     "210"
+    ],
+    [
+     "430",
+     "210"
+    ],
+    [
+     "430",
+     "210"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ]
+   ],
+   "lines": [
+    "Welcome to the Wagtail Bakery!",
+    "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+    "Learn more about Wagtail",
+    "Breads",
+    "Anadama",
+    "Anpan",
+    "Appam",
+    "Arepa",
+    "Bread is a staple food prepared from a dough of flour and water, usually by baking. Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of agriculture.",
+    "Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be leavened by processes such as reliance on naturally occurring sourdough microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing.",
+    "Locations",
+    "Hof",
+    "Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa …",
+    "Reykjavik",
+    "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o …",
+    "Vik",
+    "Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow …",
+    "Blog",
+    "Tracking Wild Yeast",
+    "Bread and Circuses",
+    "The Great Icelandic Baking Show",
+    "The Joy of (Baking) Soda",
+    "The Greatest Thing Since Sliced Bread",
+    "Desserts with Benefits"
+   ]
+  },
+  "text_only": {
+   "imgs": [
+    [
+     "180",
+     "140"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "430",
+     "210"
+    ],
+    [
+     "430",
+     "210"
+    ],
+    [
+     "430",
+     "210"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ]
+   ],
+   "lines": [
+    "Welcome to the Wagtail Bakery!",
+    "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+    "Learn more about Wagtail",
+    "There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby.",
+    "Breads",
+    "Anadama",
+    "Anpan",
+    "Appam",
+    "Arepa",
+    "Bread is a staple food prepared from a dough of flour and water, usually by baking. Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of agriculture.",
+    "Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be leavened by processes such as reliance on naturally occurring sourdough microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing.",
+    "Locations",
+    "Hof",
+    "Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa …",
+    "Reykjavik",
+    "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o …",
+    "Vik",
+    "Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow …",
+    "Blog",
+    "Tracking Wild Yeast",
+    "Bread and Circuses",
+    "The Great Icelandic Baking Show",
+    "The Joy of (Baking) Soda",
+    "The Greatest Thing Since Sliced Bread",
+    "Desserts with Benefits"
+   ]
+  },
+  "title_only": {
+   "imgs": [
+    [
+     "180",
+     "140"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "430",
+     "210"
+    ],
+    [
+     "430",
+     "210"
+    ],
+    [
+     "430",
+     "210"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ]
+   ],
+   "lines": [
+    "Welcome to the Wagtail Bakery!",
+    "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+    "Learn more about Wagtail",
+    "Our most excellent bread",
+    "Breads",
+    "Anadama",
+    "Anpan",
+    "Appam",
+    "Arepa",
+    "Bread is a staple food prepared from a dough of flour and water, usually by baking. Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of agriculture.",
+    "Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be leavened by processes such as reliance on naturally occurring sourdough microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing.",
+    "Locations",
+    "Hof",
+    "Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa …",
+    "Reykjavik",
+    "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o …",
+    "Vik",
+    "Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow …",
+    "Blog",
+    "Tracking Wild Yeast",
+    "Bread and Circuses",
+    "The Great Icelandic Baking Show",
+    "The Joy of (Baking) Soda",
+    "The Greatest Thing Since Sliced Bread",
+    "Desserts with Benefits"
+   ]
+  }
+ },
+ "test_b2_03_featured_sections_show_up_to_four_three_six": {
+  "as_loaded": [
+   "Welcome to the Wagtail Bakery!",
+   "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+   "Learn more about Wagtail",
+   "Our most excellent bread",
+   "There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby.",
+   "Breads",
+   "Anadama",
+   "Anpan",
+   "Appam",
+   "Arepa",
+   "Bread is a staple food prepared from a dough of flour and water, usually by baking. Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of agriculture.",
+   "Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be leavened by processes such as reliance on naturally occurring sourdough microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing.",
+   "Locations",
+   "Hof",
+   "Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa …",
+   "Reykjavik",
+   "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o …",
+   "Vik",
+   "Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow …",
+   "Blog",
+   "Tracking Wild Yeast",
+   "Bread and Circuses",
+   "The Great Icelandic Baking Show",
+   "The Joy of (Baking) Soda",
+   "The Greatest Thing Since Sliced Bread",
+   "Desserts with Benefits"
+  ],
+  "blog_seven": [
+   "Welcome to the Wagtail Bakery!",
+   "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+   "Learn more about Wagtail",
+   "Our most excellent bread",
+   "There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby.",
+   "Breads",
+   "Anadama",
+   "Anpan",
+   "Appam",
+   "Arepa",
+   "Bread is a staple food prepared from a dough of flour and water, usually by baking. Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of agriculture.",
+   "Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be leavened by processes such as reliance on naturally occurring sourdough microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing.",
+   "Locations",
+   "Hof",
+   "Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa …",
+   "Reykjavik",
+   "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o …",
+   "Vik",
+   "Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow …",
+   "Blog",
+   "Tracking Wild Yeast",
+   "Bread and Circuses",
+   "The Great Icelandic Baking Show",
+   "The Joy of (Baking) Soda",
+   "The Greatest Thing Since Sliced Bread",
+   "Desserts with Benefits"
+  ]
+ },
+ "test_b2_04_standard_page_header_small_image_and_title": {
+  "imgs": [
+   [
+    "500",
+    "375"
+   ]
+  ],
+  "top": [
+   "Home",
+   "About",
+   "About",
+   "Welcome to the Wagtail Demo Site!"
+  ]
+ },
+ "test_b2_05_hero_when_image_else_title_and_subtitle": {
+  "with_image": {
+   "contact": {
+    "imgs": [],
+    "top": [
+     "Home",
+     "Contact Us",
+     "Contact Us",
+     "We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site.",
+     "This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email."
+    ]
+   },
+   "gallery": {
+    "imgs": [
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ]
+    ],
+    "top": [
+     "Home",
+     "Gallery",
+     "Gallery",
+     "Some of our best-baked images, from around the world.",
+     "Breads 1"
+    ]
+   },
+   "post": {
+    "imgs": [
+     [
+      "50",
+      "50"
+     ],
+     [
+      "600",
+      "600"
+     ]
+    ],
+    "top": [
+     "Home",
+     "Blog",
+     "Tracking Wild Yeast",
+     "Tracking Wild Yeast",
+     "The art of cultivating yeast"
+    ]
+   }
+  },
+  "without_image": {
+   "contact": {
+    "imgs": [],
+    "top": [
+     "Home",
+     "Contact Us",
+     "Contact Us",
+     "We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site.",
+     "This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email."
+    ]
+   },
+   "gallery": {
+    "imgs": [
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ],
+     [
+      null,
+      null
+     ]
+    ],
+    "top": [
+     "Home",
+     "Gallery",
+     "Gallery",
+     "Some of our best-baked images, from around the world.",
+     "Breads 1"
+    ]
+   },
+   "post": {
+    "imgs": [
+     [
+      "50",
+      "50"
+     ],
+     [
+      "600",
+      "600"
+     ]
+    ],
+    "top": [
+     "Home",
+     "Blog",
+     "Tracking Wild Yeast",
+     "Tracking Wild Yeast",
+     "The art of cultivating yeast"
+    ]
+   }
+  }
+ },
+ "test_b2_06_tag_list_is_distinct_and_sorted": [
+  [
+   "baking",
+   "/blog/tags/baking"
+  ],
+  [
+   "dessert",
+   "/blog/tags/dessert"
+  ],
+  [
+   "fermentation",
+   "/blog/tags/fermentation"
+  ],
+  [
+   "fire",
+   "/blog/tags/fire"
+  ],
+  [
+   "grain",
+   "/blog/tags/grain"
+  ],
+  [
+   "sandwich",
+   "/blog/tags/sandwich"
+  ],
+  [
+   "soda",
+   "/blog/tags/soda"
+  ],
+  [
+   "yeast",
+   "/blog/tags/yeast"
+  ]
+ ],
+ "test_b2_07_tag_screen_heading": {
+  "baking": [
+   "Viewing all blog posts by baking",
+   "The Greatest Thing Since Sliced Bread"
+  ],
+  "dessert": [
+   "Viewing all blog posts by dessert",
+   "Desserts with Benefits"
+  ],
+  "fermentation": [
+   "Viewing all blog posts by fermentation",
+   "Tracking Wild Yeast"
+  ]
+ },
+ "test_b2_08_empty_blog_shows_oh_snap": {
+  "lines": [
+   "Empty blog",
+   "Home",
+   "Empty blog",
+   "Empty blog",
+   "Welcome to our blog",
+   "Oh, snap. Looks like we were too busy baking to write any blog posts. Sorry."
+  ],
+  "status": 200
+ },
+ "test_b2_09_blog_card_image_title_intro_date_author": {
+  "cards": [
+   "The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins",
+   "Desserts with Benefits A Boston cream pie is a yellow butter cake that is filled with custard or … Feb. 24, 2019 by Olivia Ava",
+   "Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava",
+   "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+   "The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+   "Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson"
+  ],
+  "imgs": [
+   [
+    "850",
+    "450"
+   ],
+   [
+    "850",
+    "450"
+   ],
+   [
+    "850",
+    "450"
+   ],
+   [
+    "850",
+    "450"
+   ],
+   [
+    "850",
+    "450"
+   ],
+   [
+    "850",
+    "450"
+   ]
+  ]
+ },
+ "test_b2_10_blog_post_avatar_and_tagged_with": {
+  "/blog/bread-circuses/": {
+   "imgs": [
+    [
+     "50",
+     "50"
+    ],
+    [
+     "481",
+     "481"
+    ],
+    [
+     "600",
+     "600"
+    ]
+   ],
+   "tag_links": [
+    [
+     "yeast",
+     "/blog/tags/yeast"
+    ],
+    [
+     "fire",
+     "/blog/tags/fire"
+    ]
+   ],
+   "tagged_with": [
+    "yeast fire",
+    "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+    "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+   ]
+  },
+  "/blog/joy-baking-soda/": {
+   "imgs": [
+    [
+     "50",
+     "50"
+    ],
+    [
+     "50",
+     "50"
+    ],
+    [
+     "600",
+     "600"
+    ],
+    [
+     "600",
+     "600"
+    ]
+   ],
+   "tag_links": [
+    [
+     "grain",
+     "/blog/tags/grain"
+    ],
+    [
+     "soda",
+     "/blog/tags/soda"
+    ],
+    [
+     "yeast",
+     "/blog/tags/yeast"
+    ]
+   ],
+   "tagged_with": [
+    "grain soda yeast",
+    "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+    "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+   ]
+  },
+  "/blog/wild-yeast/": {
+   "imgs": [
+    [
+     "50",
+     "50"
+    ],
+    [
+     "600",
+     "600"
+    ]
+   ],
+   "tag_links": [
+    [
+     "yeast",
+     "/blog/tags/yeast"
+    ],
+    [
+     "fermentation",
+     "/blog/tags/fermentation"
+    ]
+   ],
+   "tagged_with": [
+    "yeast fermentation",
+    "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+    "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+   ]
+  }
+ },
+ "test_b2_11_bread_card_image_title_origin_type": {
+  "cards": [
+   "Bolani Origin Afghanistan Type Flatbread",
+   "Black bread Origin Scandinavia Type Rye bread",
+   "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+   "Bazin Origin Libya Type Unleavened bread",
+   "Bammy Origin Jamaica Type Flatbread",
+   "Baguette Origin France Type Yeast bread",
+   "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+   "Arepa Origin South America (Northern) Type Cornbread",
+   "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+   "Anpan Origin Japan Type Sweet bun",
+   "Anadama Origin United States (New England) Type Yeast bread"
+  ],
+  "imgs": [
+   [
+    "180",
+    "180"
+   ],
+   [
+    "180",
+    "180"
+   ],
+   [
+    "180",
+    "180"
+   ],
+   [
+    "180",
+    "180"
+   ],
+   [
+    "180",
+    "180"
+   ],
+   [
+    "180",
+    "180"
+   ],
+   [
+    "180",
+    "180"
+   ],
+   [
+    "180",
+    "180"
+   ],
+   [
+    "180",
+    "180"
+   ],
+   [
+    "180",
+    "180"
+   ],
+   [
+    "180",
+    "180"
+   ]
+  ]
+ },
+ "test_b2_12_page_numbers_shown_whenever_two_or_more_breads": {
+  "eleven": [
+   "previous",
+   "1 (current)",
+   "next"
+  ],
+  "one": [],
+  "two": [
+   "previous",
+   "1 (current)",
+   "next"
+  ]
+ },
+ "test_b2_13_page_number_link_address": {
+  "/breads/": [
+   [
+    "2",
+    "?page=&page=2"
+   ],
+   [
+    "next",
+    "?page=2"
+   ]
+  ],
+  "/breads/?page=2": [
+   [
+    "previous",
+    "?page=1"
+   ],
+   [
+    "1",
+    "?page=&page=1"
+   ]
+  ]
+ },
+ "test_b2_14_bread_detail_ingredients_image_hidden_when_empty": {
+  "bagel_with_three_ingredients": {
+   "imgs": [
+    [
+     "500",
+     "432"
+    ],
+    [
+     "500",
+     "432"
+    ]
+   ],
+   "lines": [
+    "Home",
+    "Breads",
+    "Bagel",
+    "Bagel",
+    "Though the origins of bagels are somewhat obscure, it is known that they were widely consumed in eastern European Jewish communities from the 17th century.",
+    "Origin",
+    "Polish/Ashkenazi Jewish",
+    "Type",
+    "Yeast bread",
+    "Ingredients",
+    "Flour",
+    "Cinnamon",
+    "Salt"
+   ]
+  },
+  "bagel_without_ingredients": {
+   "imgs": [
+    [
+     "500",
+     "432"
+    ],
+    [
+     "500",
+     "432"
+    ]
+   ],
+   "lines": [
+    "Home",
+    "Breads",
+    "Bagel",
+    "Bagel",
+    "Though the origins of bagels are somewhat obscure, it is known that they were widely consumed in eastern European Jewish communities from the 17th century.",
+    "Origin",
+    "Polish/Ashkenazi Jewish",
+    "Type",
+    "Yeast bread"
+   ]
+  },
+  "bagel_without_origin_and_type": {
+   "imgs": [
+    [
+     "500",
+     "432"
+    ],
+    [
+     "500",
+     "432"
+    ]
+   ],
+   "lines": [
+    "Home",
+    "Breads",
+    "Bagel",
+    "Bagel",
+    "Though the origins of bagels are somewhat obscure, it is known that they were widely consumed in eastern European Jewish communities from the 17th century.",
+    "Ingredients",
+    "Flour",
+    "Cinnamon",
+    "Salt"
+   ]
+  },
+  "slugs_with_ingredients_as_loaded": []
+ },
+ "test_b2_15_location_card_map_link_and_address": {
+  "lines": [
+   "Home",
+   "Locations",
+   "Locations",
+   "You can find our fine bakeries in friendly cities all over the world.",
+   "Akranes",
+   "Skagabraut 43, 300 Akranes, Iceland",
+   "Map",
+   "Hof",
+   "Hof 2, Lækjarhús, 785 Öræfi, Iceland",
+   "Map",
+   "Höfn",
+   "Hafnarbraut, 780 Höfn í Hornafirði, Iceland",
+   "Map",
+   "Reykjavik",
+   "Laugavegur 36, 101 Reykjavík, Iceland",
+   "Map",
+   "Selfoss",
+   "Eyravegur, 800 Selfoss, Iceland",
+   "Map",
+   "Vik",
+   "Klettsvegi 1, 870 Vík, Iceland",
+   "Map"
+  ],
+  "map_links": [
+   [
+    "Map",
+    "https://google.com/maps/?q=64.3214253,-22.0674947"
+   ],
+   [
+    "Map",
+    "https://google.com/maps/?q=63.9095213,-16.7093877"
+   ],
+   [
+    "Map",
+    "https://google.com/maps/?q=64.2518583,-15.2037097"
+   ],
+   [
+    "Map",
+    "https://google.com/maps/?q=64.144018, -21.950953"
+   ],
+   [
+    "Map",
+    "https://google.com/maps/?q=63.9375899, -21.0419085"
+   ],
+   [
+    "Map",
+    "https://google.com/maps/?q=63.419061,-19.0064982"
+   ]
+  ]
+ },
+ "test_b2_16_opening_hours_by_weekday_closed_or_range": {
+  "/locations/akranes/": [
+   "MON: 9 a.m. - 6 p.m. TUES: 9 a.m. - 8 p.m. WED: 6 a.m. - 6 p.m. THUR: 9 a.m. - 10 p.m. FRI: 9 a.m. - 6 p.m. SAT: 9 a.m. - 1 p.m. SUN: Closed"
+  ],
+  "/locations/hofn/": [
+   "MON: 9 a.m. - 6 p.m. TUES: 9 a.m. - 8 p.m. WED: 6 a.m. - 6 p.m. THUR: 9 a.m. - 10 p.m. FRI: 9 a.m. - 6 p.m. SAT: 9 a.m. - 1 p.m. SUN: Closed"
+  ],
+  "/locations/london/": [
+   "MON: 6 a.m. - 8 p.m. TUES: 5 a.m. - 9 p.m. WED: 8 a.m. - 6 p.m. THUR: 7 a.m. - 7 p.m. FRI: Closed SAT: 7 a.m. - 7 p.m. SUN: 9 a.m. - noon"
+  ],
+  "/locations/new-york/": [
+   "MON: 8 a.m. - 6 p.m. TUES: 8 a.m. - 8 p.m. WED: 8 a.m. - 8 p.m. THUR: 8 a.m. - 5 p.m. FRI: 8 a.m. - 5 p.m. SAT: Closed SUN: Closed"
+  ],
+  "/locations/reykjavik/": [
+   "MON: 9 a.m. - 6 p.m. TUES: 9 a.m. - 8 p.m. WED: 6 a.m. - 6 p.m. THUR: 9 a.m. - 10 p.m. FRI: 9 a.m. - 6 p.m. SAT: 9 a.m. - 1 p.m. SUN: Closed"
+  ],
+  "/locations/wellington/": [
+   "MON: 8 a.m. - 6 p.m. TUES: Closed WED: 9 a.m. - 6 p.m. THUR: 9 a.m. - 6 p.m. FRI: 9 a.m. - 6 p.m. SAT: 7 a.m. - 1 p.m. SUN: Closed"
+  ]
+ },
+ "test_b2_17_location_detail_address_map_and_body": {
+  "/locations/akranes/": {
+   "lines": [
+    "Home",
+    "Locations",
+    "Akranes",
+    "Akranes",
+    "This location is currently open",
+    "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o macaroon tootsie roll ice cream. Biscuit caramels apple pie. Marshmallow lollipop gingerbread chocolate powder ice cream tootsie roll.",
+    "Opening hours",
+    "MON: 9 a.m. - 6 p.m. TUES: 9 a.m. - 8 p.m. WED: 6 a.m. - 6 p.m. THUR: 9 a.m. - 10 p.m. FRI: 9 a.m. - 6 p.m. SAT: 9 a.m. - 1 p.m. SUN: Closed",
+    "Address",
+    "Skagabraut 43,",
+    "300 Akranes,",
+    "Iceland",
+    "Gingerbread jujubes pudding lollipop cake sweet pudding biscuit. Dessert sweet roll gummies. Pudding jujubes powder macaroon. Lollipop sweet roll jelly-o tiramisu chupa chups marzipan tart cookie. Macaroon tootsie roll lemon drops. Fruitcake macaroon liquorice bonbon chocolate bar caramels donut pastry. Wafer candy canes jujubes powder gummi bears candy canes biscuit pastry oat cake. Halvah pastry lemon drops gummi bears lemon drops powder. Tart lollipop bonbon apple pie sugar plum gummies cake.",
+    "Soufflé sweet roll caramels toffee. Ice cream cotton candy jelly-o sweet roll sugar plum dessert chupa chups. Dragée ice cream chocolate cake candy canes sugar plum pudding cheesecake. Tart jelly beans liquorice ice cream gummi bears lollipop tiramisu. Ice cream pie sweet roll liquorice. Tiramisu jujubes lollipop chocolate tiramisu. Cotton candy jelly cake lemon drops lollipop. Tootsie roll chocolate bar jelly-o cookie wafer cookie toffee pastry. Sugar plum chocolate bar jelly beans gummies jujubes sweet chocolate cake."
+   ],
+   "map_script": true
+  },
+  "/locations/new-york/": {
+   "lines": [
+    "Home",
+    "Locations",
+    "Hof",
+    "Hof",
+    "This location is currently open",
+    "Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa chups bonbon cake pie caramels. Pie gingerbread cake caramels chocolate cake tiramisu wafer.",
+    "Opening hours",
+    "MON: 8 a.m. - 6 p.m. TUES: 8 a.m. - 8 p.m. WED: 8 a.m. - 8 p.m. THUR: 8 a.m. - 5 p.m. FRI: 8 a.m. - 5 p.m. SAT: Closed SUN: Closed",
+    "Address",
+    "Hof 2,",
+    "Lækjarhús,",
+    "785 Öræfi,",
+    "Iceland",
+    "Chocolate bar I love marzipan chupa chups soufflé chocolate bar. Biscuit caramels lollipop cookie. Macaroon I love tart pudding topping I love. Jujubes macaroon gummies pudding icing cake pastry. Candy canes candy chocolate cake I love chocolate carrot cake halvah. I love croissant I love donut. Chocolate sweet chocolate cake cotton candy soufflé caramels pie tiramisu I love. Lemon drops topping caramels. Pudding candy cotton candy gingerbread jelly beans jelly-o tiramisu cotton candy soufflé. Cake bear claw cupcake pastry gummi bears cake.",
+    "Never say no to more",
+    "Muffin wafer chocolate cake bonbon icing chupa chups cupcake. Pudding dragée soufflé icing caramels chupa chups sweet muffin. Pastry fruitcake pastry dessert chupa chups. Sugar plum wafer chupa chups tootsie roll candy chocolate bar soufflé sesame snaps jelly-o. Dessert macaroon jelly fruitcake jujubes marshmallow cake. Gummies soufflé cotton candy candy pastry powder topping muffin cotton candy. I love jelly beans I love I love chocolate cake fruitcake oat cake dragée dessert.",
+    "Chupa chups marzipan pie caramels cotton candy jelly-o. Pie sweet cake soufflé apple pie cake. Chocolate cake chupa chups bear claw cotton candy. I love marshmallow chocolate sweet I love. Dragée donut cotton candy jujubes ice cream. Marshmallow gummies gingerbread marzipan. Caramels tootsie roll cake. Macaroon chocolate liquorice ice cream. Candy biscuit chupa chups chocolate cake cake danish. Sesame snaps I love macaroon cupcake bear claw chocolate cake I love candy canes."
+   ],
+   "map_script": true
+  }
+ },
+ "test_b2_18_map_script_has_lat_long_and_api_key": {
+  "akranes": {
+   "lat_long": "64.3214253,-22.0674947",
+   "map_api_script": [
+    "https://maps.googleapis.com/maps/api/js?key=AIzaSyD31CT9P9KxvNUJOwDq2kcFEIG8ADgaFgw&callback=initMap"
+   ],
+   "script_has_lat": true,
+   "script_has_long": true
+  },
+  "hofn": {
+   "lat_long": "64.2518583,-15.2037097",
+   "map_api_script": [
+    "https://maps.googleapis.com/maps/api/js?key=AIzaSyD31CT9P9KxvNUJOwDq2kcFEIG8ADgaFgw&callback=initMap"
+   ],
+   "script_has_lat": true,
+   "script_has_long": true
+  },
+  "london": {
+   "lat_long": "63.419061,-19.0064982",
+   "map_api_script": [
+    "https://maps.googleapis.com/maps/api/js?key=AIzaSyD31CT9P9KxvNUJOwDq2kcFEIG8ADgaFgw&callback=initMap"
+   ],
+   "script_has_lat": true,
+   "script_has_long": true
+  }
+ },
+ "test_b2_19_search_result_prefix_and_description": {
+  "bread": [
+   "Search results",
+   "You searched for “bread”",
+   "Bread Bagel",
+   "Bread Black bread",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Joy of (Baking) Soda",
+   "Blog post: The Greatest Thing Since Sliced Bread",
+   "Blog post: Described bread post",
+   "A described bread post for search."
+  ],
+  "croissant": [
+   "Search results",
+   "You searched for “croissant”",
+   "Location: Hof",
+   "Location: Vik",
+   "Location: Selfoss"
+  ]
+ },
+ "test_b2_20_three_search_messages": {
+  "empty": [
+   "Search results",
+   "You didn’t search for anything!"
+  ],
+  "found": [
+   "Search results",
+   "You searched for “bread”",
+   "Bread Bagel"
+  ],
+  "no_query": [
+   "Search results",
+   "You didn’t search for anything!"
+  ],
+  "none": [
+   "Search results",
+   "No results found"
+  ]
+ },
+ "test_b2_21_bad_page_goes_first_too_large_goes_last": {
+  "page=-1": [
+   "Search results",
+   "You searched for “bread”",
+   "Blog post: Bread extra post 5",
+   "Blog post: Bread extra post 6"
+  ],
+  "page=0": [
+   "Search results",
+   "You searched for “bread”",
+   "Blog post: Bread extra post 5",
+   "Blog post: Bread extra post 6"
+  ],
+  "page=1": [
+   "Search results",
+   "You searched for “bread”",
+   "Bread Bagel",
+   "Bread Black bread",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Joy of (Baking) Soda",
+   "Blog post: The Greatest Thing Since Sliced Bread",
+   "Blog post: Bread extra post 1",
+   "Blog post: Bread extra post 2",
+   "Blog post: Bread extra post 3",
+   "Blog post: Bread extra post 4"
+  ],
+  "page=2": [
+   "Search results",
+   "You searched for “bread”",
+   "Blog post: Bread extra post 5",
+   "Blog post: Bread extra post 6"
+  ],
+  "page=3": [
+   "Search results",
+   "You searched for “bread”",
+   "Blog post: Bread extra post 5",
+   "Blog post: Bread extra post 6"
+  ],
+  "page=99": [
+   "Search results",
+   "You searched for “bread”",
+   "Blog post: Bread extra post 5",
+   "Blog post: Bread extra post 6"
+  ],
+  "page=abc": [
+   "Search results",
+   "You searched for “bread”",
+   "Bread Bagel",
+   "Bread Black bread",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Joy of (Baking) Soda",
+   "Blog post: The Greatest Thing Since Sliced Bread",
+   "Blog post: Bread extra post 1",
+   "Blog post: Bread extra post 2",
+   "Blog post: Bread extra post 3",
+   "Blog post: Bread extra post 4"
+  ]
+ },
+ "test_b2_22_five_fields_in_order_with_required_marks": [
+  "Home",
+  "Contact Us",
+  "Contact Us",
+  "We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site.",
+  "This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email.",
+  "Subject",
+  "*",
+  "Your Name",
+  "*",
+  "Your Email",
+  "*",
+  "Purpose",
+  "*",
+  "Comment",
+  "Question",
+  "Feedback",
+  "Body",
+  "*",
+  "What's on your mind?"
+ ],
+ "test_b2_23_only_subject_error_is_shown": {
+  "bad_email": {
+   "errors": [],
+   "status": 200,
+   "thanks": false
+  },
+  "empty": {
+   "errors": [
+    "This field is required."
+   ],
+   "status": 200,
+   "thanks": false
+  },
+  "no_body": {
+   "errors": [],
+   "status": 200,
+   "thanks": false
+  },
+  "no_email": {
+   "errors": [],
+   "status": 200,
+   "thanks": false
+  },
+  "no_name": {
+   "errors": [],
+   "status": 200,
+   "thanks": false
+  },
+  "no_subject": {
+   "errors": [
+    "This field is required."
+   ],
+   "status": 200,
+   "thanks": false
+  }
+ },
+ "test_b2_24_post_same_url_then_thank_you": {
+  "chain": [],
+  "lines": [
+   "Home",
+   "Contact Us",
+   "Contact Us",
+   "Thanks!",
+   "We've received your message and will get back to you shortly."
+  ],
+  "status": 200
+ }
+}

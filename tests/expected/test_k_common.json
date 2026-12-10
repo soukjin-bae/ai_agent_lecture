@@ -1,0 +1,481 @@
+{
+ "test_a01_header_menu_in_order_and_clickable": {
+  "menu": [
+   [
+    "The Wagtail Bakery",
+    "/"
+   ],
+   [
+    "Breads",
+    "/breads/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ],
+   [
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    "Contact Us",
+    "/contact-us/"
+   ],
+   [
+    "About",
+    "/about/"
+   ]
+  ],
+  "reach": {
+   "/": [
+    200,
+    "Wagtail demo bakery Home"
+   ],
+   "/about/": [
+    200,
+    "Wagtail demo bakery About"
+   ],
+   "/blog/": [
+    200,
+    "Wagtail demo bakery Wagtail Bakeries Blog"
+   ],
+   "/breads/": [
+    200,
+    "Wagtail demo bakery Breads"
+   ],
+   "/contact-us/": [
+    200,
+    "Wagtail demo bakery Contact Us"
+   ],
+   "/gallery/": [
+    200,
+    "Wagtail demo bakery Gallery"
+   ],
+   "/locations/": [
+    200,
+    "Wagtail demo bakery Locations"
+   ]
+  }
+ },
+ "test_a02_current_menu_item_is_marked_active": {
+  "/": [],
+  "/about/": [
+   "About"
+  ],
+  "/blog/": [
+   "Blog"
+  ],
+  "/blog/bread-circuses/": [
+   "Blog"
+  ],
+  "/breads/": [
+   "Breads"
+  ],
+  "/breads/bagel/": [
+   "Breads"
+  ],
+  "/contact-us/": [
+   "Contact Us"
+  ],
+  "/gallery/": [
+   "Gallery"
+  ],
+  "/locations/": [
+   "Locations"
+  ],
+  "/locations/akranes/": [
+   "Locations"
+  ],
+  "/search/?q=bread": []
+ },
+ "test_a04_header_search_without_slash": {
+  "chain": [
+   [
+    "/search/?q=bread",
+    301
+   ]
+  ],
+  "lines": [
+   "Search results",
+   "You searched for “bread”",
+   "Bread Bagel",
+   "Bread Black bread",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Joy of (Baking) Soda",
+   "Blog post: The Greatest Thing Since Sliced Bread"
+  ],
+  "status": 200
+ },
+ "test_a05_footer_links_and_text": {
+  "/": {
+   "external": [
+    [
+     "staple food",
+     "https://en.wikipedia.org/wiki/Staple_food"
+    ],
+    [
+     "dough",
+     "https://en.wikipedia.org/wiki/Dough"
+    ],
+    [
+     "flour",
+     "https://en.wikipedia.org/wiki/Flour"
+    ],
+    [
+     "water",
+     "https://en.wikipedia.org/wiki/Water"
+    ],
+    [
+     "baking",
+     "https://en.wikipedia.org/wiki/Baking"
+    ],
+    [
+     "agriculture",
+     "https://en.wikipedia.org/wiki/Agriculture#History"
+    ],
+    [
+     "leavened",
+     "https://en.wikipedia.org/wiki/Leaven"
+    ],
+    [
+     "sourdough",
+     "https://en.wikipedia.org/wiki/Sourdough"
+    ],
+    [
+     "",
+     "https://github.com/wagtail/wagtail"
+    ],
+    [
+     "",
+     "https://twitter.com/wagtailcms"
+    ],
+    [
+     "",
+     "https://wagtail.org/"
+    ]
+   ],
+   "text": [
+    "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+    "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+   ]
+  },
+  "/blog/": {
+   "external": [
+    [
+     "",
+     "https://github.com/wagtail/wagtail"
+    ],
+    [
+     "",
+     "https://twitter.com/wagtailcms"
+    ],
+    [
+     "",
+     "https://wagtail.org/"
+    ]
+   ],
+   "text": [
+    "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+    "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+   ]
+  }
+ },
+ "test_a06_breadcrumb_path_on_child_pages": {
+  "/blog/bread-circuses/": {
+   "crumbs": [
+    [
+     "Home",
+     "/"
+    ],
+    [
+     "Blog",
+     "/blog/"
+    ]
+   ],
+   "top": [
+    "Home",
+    "Blog",
+    "Bread and Circuses"
+   ]
+  },
+  "/breads/bagel/": {
+   "crumbs": [
+    [
+     "Home",
+     "/"
+    ],
+    [
+     "Breads",
+     "/breads/"
+    ]
+   ],
+   "top": [
+    "Home",
+    "Breads",
+    "Bagel"
+   ]
+  },
+  "/locations/akranes/": {
+   "crumbs": [
+    [
+     "Home",
+     "/"
+    ],
+    [
+     "Locations",
+     "/locations/"
+    ]
+   ],
+   "top": [
+    "Home",
+    "Locations",
+    "Akranes"
+   ]
+  }
+ },
+ "test_a07_404_and_500_use_site_design": {
+  "404": {
+   "lines": [
+    "Page not found",
+    "Sorry, this page could not be found."
+   ],
+   "menu": [
+    [
+     "The Wagtail Bakery",
+     "/"
+    ],
+    [
+     "Breads",
+     "/breads/"
+    ],
+    [
+     "Locations",
+     "/locations/"
+    ],
+    [
+     "Blog",
+     "/blog/"
+    ],
+    [
+     "Gallery",
+     "/gallery/"
+    ],
+    [
+     "Contact Us",
+     "/contact-us/"
+    ],
+    [
+     "About",
+     "/about/"
+    ]
+   ],
+   "status": 404,
+   "title": "Wagtail demo bakery"
+  },
+  "500": {
+   "lines": [
+    "Internal server error",
+    "Sorry, there seems to be an error. Please try again soon."
+   ],
+   "menu": [],
+   "status": 500,
+   "title": "Internal server error"
+  }
+ },
+ "test_a08_images_and_static_files_load": [
+  [
+   "link",
+   "/static/css/bootstrap.min.css",
+   200
+  ],
+  [
+   "link",
+   "/static/wagtailfontawesome/css/fontawesome.css",
+   200
+  ],
+  [
+   "link",
+   "/static/css/font-alegreya.css",
+   200
+  ],
+  [
+   "link",
+   "/static/css/font-lato.css",
+   200
+  ],
+  [
+   "link",
+   "/static/css/main.css",
+   200
+  ],
+  [
+   "link",
+   "/static/css/font-lora.css",
+   200
+  ],
+  [
+   "link",
+   "/static/css/font-open-sans.css",
+   200
+  ],
+  [
+   "img",
+   "/media/images/Breads_1.2e16d0ba.fill-200x200-c100.jpg",
+   200
+  ],
+  [
+   "img",
+   "/media/images/Anadama_bread_1.2e16d0ba.fill-180x140-c100.jpg",
+   200
+  ],
+  [
+   "img",
+   "/media/images/Bean-jam-bunanpankatori-cityj.2e16d0ba.fill-180x140-c100.jpg",
+   200
+  ],
+  [
+   "img",
+   "/media/images/Appam_served_with_Coconut_Mil.2e16d0ba.fill-180x140-c100.jpg",
+   200
+  ],
+  [
+   "img",
+   "/media/images/Arepa_asada.2e16d0ba.fill-180x140-c100.jpg",
+   200
+  ],
+  [
+   "img",
+   "/media/images/hof-cornell-university-filter.df5c97ba.fill-430x210-c100.jpg",
+   200
+  ],
+  [
+   "img",
+   "/media/images/reykjavik-sverrir-thorolfsson.2e16d0ba.fill-430x210-c100.jpg",
+   200
+  ],
+  [
+   "img",
+   "/media/images/vik.2e16d0ba.fill-430x210-c100.jpg",
+   200
+  ],
+  [
+   "img",
+   "/media/images/yeast.2e16d0ba.fill-430x254-c100.jpg",
+   200
+  ],
+  [
+   "img",
+   "/media/images/Bedouins_making_bread.2e16d0ba.fill-430x254-c100.jpg",
+   200
+  ],
+  [
+   "img",
+   "/media/images/Olandshvedebrod_6082070226.2e16d0ba.fill-430x254-c100.jpg",
+   200
+  ],
+  [
+   "img",
+   "/media/images/bakingsoda.2e16d0ba.fill-430x254-c100.jpg",
+   200
+  ],
+  [
+   "img",
+   "/media/images/sliced.2e16d0ba.fill-430x254-c100.jpg",
+   200
+  ],
+  [
+   "img",
+   "/media/images/bostoncream.2e16d0ba.fill-430x254-c100.jpg",
+   200
+  ],
+  [
+   "script",
+   "/static/js/jquery-1.12.4.min.js",
+   200
+  ],
+  [
+   "script",
+   "/static/js/bootstrap.min.js",
+   200
+  ]
+ ],
+ "test_a09_title_and_meta_description": {
+  "/": [
+   "Wagtail demo bakery Home",
+   ""
+  ],
+  "/about/": [
+   "Wagtail demo bakery About",
+   ""
+  ],
+  "/blog/": [
+   "Wagtail demo bakery Wagtail Bakeries Blog",
+   ""
+  ],
+  "/blog/bread-circuses/": [
+   "Wagtail demo bakery Bread and Circuses",
+   ""
+  ],
+  "/blog/tags/baking/": [
+   "Wagtail demo bakery",
+   ""
+  ],
+  "/breads/": [
+   "Wagtail demo bakery Breads",
+   ""
+  ],
+  "/breads/bagel/": [
+   "Wagtail demo bakery Bagel",
+   ""
+  ],
+  "/contact-us/": [
+   "Wagtail demo bakery Contact Us",
+   ""
+  ],
+  "/gallery/": [
+   "Wagtail demo bakery Gallery",
+   ""
+  ],
+  "/locations/": [
+   "Wagtail demo bakery Locations",
+   ""
+  ],
+  "/locations/akranes/": [
+   "Wagtail demo bakery Akranes",
+   ""
+  ],
+  "/search/?q=bread": [
+   "Wagtail demo bakery",
+   ""
+  ]
+ },
+ "test_a10_body_class_has_model_name": {
+  "/": "template-home-page",
+  "/about/": "template-standard-page",
+  "/blog/": "template-blog-index-page",
+  "/blog/bread-circuses/": "template-blog-page",
+  "/blog/tags/baking/": "template-",
+  "/breads/": "template-breads-index-page",
+  "/breads/bagel/": "template-bread-page",
+  "/contact-us/": "template-form-page",
+  "/gallery/": "template-gallery-page",
+  "/locations/": "template-locations-index-page",
+  "/locations/akranes/": "template-location-page",
+  "/no-such-page/": "template-404",
+  "/search/?q=bread": "template-"
+ },
+ "test_a11_favicon_redirects_only_in_debug": {
+  "debug": [
+   302,
+   "/static/img/bread-favicon.ico"
+  ],
+  "not_debug": [
+   404
+  ]
+ }
+}

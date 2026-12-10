@@ -1,0 +1,1160 @@
+{
+ "test_d1_page_and_image_counts_by_type": {
+  "base.FormPage": 1,
+  "base.GalleryPage": 1,
+  "base.HomePage": 1,
+  "base.People": 4,
+  "base.StandardPage": 1,
+  "blog.BlogIndexPage": 1,
+  "blog.BlogPage": 6,
+  "breads.BreadPage": 11,
+  "breads.BreadsIndexPage": 1,
+  "locations.LocationPage": 6,
+  "locations.LocationsIndexPage": 1,
+  "taggit.Tag": 13,
+  "wagtailcore.Page": 31,
+  "wagtaildocs.Document": 0,
+  "wagtailimages.Image": 37
+ },
+ "test_d2_1_contact_submission_saved_with_five_fields": {
+  "after_count": 2,
+  "existing": [
+   {
+    "body": "Love what you guys are doing with the site so far.",
+    "purpose": "Feedback",
+    "subject": "What's up?",
+    "your_email": "shacker@birdhouse.org",
+    "your_name": "Scot Hacker"
+   }
+  ],
+  "new": {
+   "body": "Nice",
+   "purpose": "Feedback",
+   "subject": "Hello",
+   "your_email": "t@example.com",
+   "your_name": "Tester"
+  },
+  "new_field_count": 5
+ },
+ "test_d2_2_contact_mail_addresses_and_subject": [
+  {
+   "body": "Subject: Hello\nYour Name: Tester\nYour Email: t@example.com\nPurpose: Feedback\nBody: Nice",
+   "from": "you@example.com",
+   "subject": "Contact message from Wagtail Demo site",
+   "to": [
+    "us@example.com"
+   ]
+  }
+ ],
+ "test_d2_3_search_queries_recorded_with_hits": {
+  "after_croissant": [
+   [
+    "chocolate",
+    2
+   ],
+   [
+    "circus",
+    1
+   ],
+   [
+    "croissant",
+    1
+   ],
+   [
+    "london",
+    1
+   ],
+   [
+    "potato",
+    1
+   ]
+  ],
+  "after_croissant_again_and_potato": [
+   [
+    "chocolate",
+    2
+   ],
+   [
+    "circus",
+    1
+   ],
+   [
+    "croissant",
+    2
+   ],
+   [
+    "london",
+    1
+   ],
+   [
+    "potato",
+    2
+   ]
+  ],
+  "after_empty_query": [
+   [
+    "chocolate",
+    2
+   ],
+   [
+    "circus",
+    1
+   ],
+   [
+    "croissant",
+    2
+   ],
+   [
+    "london",
+    1
+   ],
+   [
+    "potato",
+    2
+   ]
+  ],
+  "loaded": [
+   [
+    "chocolate",
+    2
+   ],
+   [
+    "circus",
+    1
+   ],
+   [
+    "london",
+    1
+   ],
+   [
+    "potato",
+    1
+   ]
+  ]
+ },
+ "test_d2_4_only_live_pages_are_shown": {
+  "blog": [
+   "Blog",
+   "baking",
+   "dessert",
+   "fermentation",
+   "fire",
+   "grain",
+   "sandwich",
+   "soda",
+   "yeast",
+   "The Great Icelandic Baking Show Nordic b",
+   "Desserts with Benefits A Boston cream pi",
+   "Bread and Circuses Baking is a method of",
+   "The Joy of (Baking) Soda During the earl",
+   "The Greatest Thing Since Sliced Bread Sa",
+   "Tracking Wild Yeast Yeasts, with their s"
+  ],
+  "breads": [
+   "/breads/",
+   "/breads/bolani/",
+   "/breads/black-bread/",
+   "/breads/bhakri/",
+   "/breads/bazin/",
+   "/breads/bammy/",
+   "/breads/baguette-french-stick-french-bread/",
+   "/breads/bagel/",
+   "/breads/arepa/",
+   "/breads/appam-hoppers/",
+   "/breads/anpan/",
+   "/breads/anadama-bread/"
+  ],
+  "locations": [
+   "/locations/",
+   "/locations/akranes/",
+   "/locations/new-york/",
+   "/locations/hofn/",
+   "/locations/reykjavik/",
+   "/locations/wellington/",
+   "/locations/london/"
+  ],
+  "search_bread": [
+   "Search results",
+   "You searched for “bread”",
+   "Bread Bagel",
+   "Bread Black bread",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Joy of (Baking) Soda",
+   "Blog post: The Greatest Thing Since Sliced Bread"
+  ],
+  "search_secret": [
+   "Search results",
+   "No results found"
+  ],
+  "sitemap_mentions_secret": false
+ },
+ "test_d2_5_published_version_shown_when_unpublished_draft_exists": {
+  "draft_title_visible": false,
+  "has_unpublished_changes": [
+   "The Greatest Thing Since Sliced Bread",
+   "Tracking Wild Yeast"
+  ],
+  "public_screen_unchanged": true,
+  "screen": [
+   "Home",
+   "Blog",
+   "Tracking Wild Yeast",
+   "Tracking Wild Yeast",
+   "The art of cultivating yeast",
+   "Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal species that can take both forms (depending on temperature or other conditions) are called dimorphic fungi (\"dimorphic\" means \"having two forms\").",
+   "Roberta Johnson",
+   "Jan. 12, 2019",
+   "Yeasts are eukaryotic, single-celled microorganisms classified as members of the fungus kingdom. The yeast lineage[which?] originated hundreds of millions of years ago, and 1,500 species are currently identified.[1][2][3] They are estimated to constitute 1% of all described fungal species.[4] Yeasts are unicellular organisms which evolved from multicellular ancestors,[5] with some species having the ability to develop multicellular characteristics by forming strings of connected budding cells known as pseudohyphae or false hyphae.[6] Yeast sizes vary greatly, depending on species and environment, typically measuring 3–4 µm in diameter, although some yeasts can grow to 40 µm in size.[7] Most yeasts reproduce asexually by mitosis, and many do so by the asymmetric division process known as budding.",
+   "Contrast with Molds",
+   "Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal species that can take both forms (depending on temperature or other conditions) are called dimorphic fungi (\"dimorphic\" means \"having two forms\").",
+   "By fermentation, the yeast species Saccharomyces cerevisiae converts carbohydrates to carbon dioxide and alcohols – for thousands of years the carbon dioxide has been used in baking and the alcohol in alcoholic beverages.[8] It is also a centrally important model organism in modern cell biology research, and is one of the most thoroughly researched eukaryotic microorganisms. Researchers have used it to gather information about the biology of the eukaryotic cell and ultimately human biology.[9] Other species of yeasts, such as Candida albicans, are opportunistic pathogens and can cause infections in humans. Yeasts have recently been used to generate electricity in microbial fuel cells,[10] and produce ethanol for the biofuel industry.",
+   "Yeasts do not form a single taxonomic or phylogenetic grouping. The term \"yeast\" is often taken as a synonym for Saccharomyces cerevisiae,[11] but the phylogenetic diversity of yeasts is shown by their placement in two separate phyla: the Ascomycota and the Basidiomycota. The budding yeasts (\"true yeasts\") are classified in the order Saccharomycetales,[12] within the phylum Ascomycota.",
+   "Raised Yummy - Creative Commons",
+   "Tagged with:",
+   "yeast fermentation"
+  ]
+ },
+ "test_d2_6_site_record_and_menu_on_other_host": {
+  "menu_on_8040": [
+   [
+    "The Wagtail Bakery",
+    "/"
+   ],
+   [
+    "Breads",
+    "/breads/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ],
+   [
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    "Contact Us",
+    "/contact-us/"
+   ],
+   [
+    "About",
+    "/about/"
+   ]
+  ],
+  "menu_unknown_host": [
+   [
+    "The Wagtail Bakery",
+    "/"
+   ],
+   [
+    "Breads",
+    "/breads/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ],
+   [
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    "Contact Us",
+    "/contact-us/"
+   ],
+   [
+    "About",
+    "/about/"
+   ]
+  ],
+  "sites": [
+   [
+    "127.0.0.1",
+    8000,
+    60,
+    true
+   ]
+  ]
+ },
+ "test_d2_7_image_renditions_per_screen": {
+  "/": {
+   "files": [
+    "Anadama_bread_1.2e16d0ba.fill-180x140-c100.jpg",
+    "Appam_served_with_Coconut_Mil.2e16d0ba.fill-180x140-c100.jpg",
+    "Arepa_asada.2e16d0ba.fill-180x140-c100.jpg",
+    "Bean-jam-bunanpankatori-cityj.2e16d0ba.fill-180x140-c100.jpg",
+    "Bedouins_making_bread.2e16d0ba.fill-430x254-c100.jpg",
+    "Breads_1.2e16d0ba.fill-200x200-c100.jpg",
+    "Olandshvedebrod_6082070226.2e16d0ba.fill-430x254-c100.jpg",
+    "bakingsoda.2e16d0ba.fill-430x254-c100.jpg",
+    "bostoncream.2e16d0ba.fill-430x254-c100.jpg",
+    "hof-cornell-university-filter.df5c97ba.fill-430x210-c100.jpg",
+    "reykjavik-sverrir-thorolfsson.2e16d0ba.fill-430x210-c100.jpg",
+    "sliced.2e16d0ba.fill-430x254-c100.jpg",
+    "vik.2e16d0ba.fill-430x210-c100.jpg",
+    "yeast.2e16d0ba.fill-430x254-c100.jpg"
+   ],
+   "sizes": [
+    [
+     "200",
+     "200"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "180",
+     "140"
+    ],
+    [
+     "430",
+     "210"
+    ],
+    [
+     "430",
+     "210"
+    ],
+    [
+     "430",
+     "210"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ],
+    [
+     "430",
+     "254"
+    ]
+   ]
+  },
+  "/about/": {
+   "files": [
+    "sprint_crew.width-500.jpg"
+   ],
+   "sizes": [
+    [
+     "500",
+     "375"
+    ]
+   ]
+  },
+  "/blog/": {
+   "files": [
+    "Bedouins_making_bread.2e16d0ba.fill-850x450-c50.jpg",
+    "Olandshvedebrod_6082070226.2e16d0ba.fill-850x450-c50.jpg",
+    "bakingsoda.2e16d0ba.fill-850x450-c50.jpg",
+    "bostoncream.2e16d0ba.fill-850x450-c50.jpg",
+    "sliced.2e16d0ba.fill-850x450-c50.jpg",
+    "yeast.2e16d0ba.fill-850x450-c50.jpg"
+   ],
+   "sizes": [
+    [
+     "850",
+     "450"
+    ],
+    [
+     "850",
+     "450"
+    ],
+    [
+     "850",
+     "450"
+    ],
+    [
+     "850",
+     "450"
+    ],
+    [
+     "850",
+     "450"
+    ],
+    [
+     "850",
+     "450"
+    ]
+   ]
+  },
+  "/blog/bread-circuses/": {
+   "files": [
+    "breads4.2e16d0ba.fill-600x600.jpg",
+    "olivia_ava.2e16d0ba.fill-50x50-c100.jpg",
+    "soda_bread.2e16d0ba.fill-600x600.jpg"
+   ],
+   "sizes": [
+    [
+     "50",
+     "50"
+    ],
+    [
+     "481",
+     "481"
+    ],
+    [
+     "600",
+     "600"
+    ]
+   ]
+  },
+  "/breads/": {
+   "files": [
+    "Anadama_bread_1.2e16d0ba.fill-180x180-c100.jpg",
+    "Appam_served_with_Coconut_Mil.2e16d0ba.fill-180x180-c100.jpg",
+    "Arepa_asada.2e16d0ba.fill-180x180-c100.jpg",
+    "Bagel.2e16d0ba.fill-180x180-c100.jpg",
+    "Baguette_de_pain_WikiCheese_L.2e16d0ba.fill-180x180-c100.jpg",
+    "Bammies.2e16d0ba.fill-180x180-c100.jpg",
+    "Bazin.2e16d0ba.fill-180x180-c100.jpg",
+    "Bean-jam-bunanpankatori-cityj.2e16d0ba.fill-180x180-c100.jpg",
+    "Bhakri_1.2e16d0ba.fill-180x180-c100.jpg",
+    "Bolani_Afghan_bread_01.2e16d0ba.fill-180x180-c100.jpg",
+    "Sourdough_rye_with_walnuts.2e16d0ba.fill-180x180-c100.jpg"
+   ],
+   "sizes": [
+    [
+     "180",
+     "180"
+    ],
+    [
+     "180",
+     "180"
+    ],
+    [
+     "180",
+     "180"
+    ],
+    [
+     "180",
+     "180"
+    ],
+    [
+     "180",
+     "180"
+    ],
+    [
+     "180",
+     "180"
+    ],
+    [
+     "180",
+     "180"
+    ],
+    [
+     "180",
+     "180"
+    ],
+    [
+     "180",
+     "180"
+    ],
+    [
+     "180",
+     "180"
+    ],
+    [
+     "180",
+     "180"
+    ]
+   ]
+  },
+  "/breads/bagel/": {
+   "files": [
+    "Bagel.width-500.jpg"
+   ],
+   "sizes": [
+    [
+     "500",
+     "432"
+    ],
+    [
+     "500",
+     "432"
+    ]
+   ]
+  },
+  "/gallery/": {
+   "files": [
+    "Bedouins_making_bread.2e16d0ba.fill-285x200-c100.jpg",
+    "Olandshvedebrod_6082070226.2e16d0ba.fill-285x200-c100.jpg",
+    "bread5.2e16d0ba.fill-285x200-c100.jpg",
+    "bread6.2e16d0ba.fill-285x200-c100.jpg",
+    "breads1.2e16d0ba.fill-285x200-c100.jpg",
+    "breads2.2e16d0ba.fill-285x200-c100.jpg",
+    "breads3.2e16d0ba.fill-285x200-c100.jpg",
+    "breads4.2e16d0ba.fill-285x200-c100.jpg",
+    "sliced.2e16d0ba.fill-285x200-c100.jpg",
+    "soda_bread.2e16d0ba.fill-285x200-c100.jpg",
+    "yeast.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   "sizes": [
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  "/locations/": {
+   "files": [
+    "Akranes.4487efaa.fill-660x270-c75.jpg",
+    "Hofn.2e16d0ba.fill-660x270-c75.jpg",
+    "aevar-gudmundsson-selfoss.2e16d0ba.fill-660x270-c75.jpg",
+    "hof-cornell-university-filter.df5c97ba.fill-660x270-c75.jpg",
+    "reykjavik-sverrir-thorolfsson.2e16d0ba.fill-660x270-c75.jpg",
+    "vik.2e16d0ba.fill-660x270-c75.jpg"
+   ],
+   "sizes": [
+    [
+     "660",
+     "270"
+    ],
+    [
+     "660",
+     "270"
+    ],
+    [
+     "660",
+     "270"
+    ],
+    [
+     "660",
+     "270"
+    ],
+    [
+     "660",
+     "270"
+    ],
+    [
+     "660",
+     "270"
+    ]
+   ]
+  }
+ },
+ "test_d2_each_page_title_slug_path_live_and_body": [
+  {
+   "live": true,
+   "screen": {
+    "lines": 26,
+    "sha1": "0693bc2de137",
+    "status": 200
+   },
+   "slug": "home",
+   "title": "Welcome to the Wagtail Bakery!",
+   "url_path": "/home/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 40,
+    "sha1": "521a97e46a0b",
+    "status": 200
+   },
+   "slug": "breads",
+   "title": "Breads",
+   "url_path": "/home/breads/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 9,
+    "sha1": "ccf64f376371",
+    "status": 200
+   },
+   "slug": "anadama-bread",
+   "title": "Anadama",
+   "url_path": "/home/breads/anadama-bread/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 9,
+    "sha1": "3eedf9e08416",
+    "status": 200
+   },
+   "slug": "anpan",
+   "title": "Anpan",
+   "url_path": "/home/breads/anpan/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 9,
+    "sha1": "b34496798cb6",
+    "status": 200
+   },
+   "slug": "appam-hoppers",
+   "title": "Appam",
+   "url_path": "/home/breads/appam-hoppers/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 9,
+    "sha1": "b115972c88bd",
+    "status": 200
+   },
+   "slug": "arepa",
+   "title": "Arepa",
+   "url_path": "/home/breads/arepa/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 9,
+    "sha1": "a1599ebe3367",
+    "status": 200
+   },
+   "slug": "bagel",
+   "title": "Bagel",
+   "url_path": "/home/breads/bagel/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 9,
+    "sha1": "de8bcc91a46c",
+    "status": 200
+   },
+   "slug": "baguette-french-stick-french-bread",
+   "title": "Baguette",
+   "url_path": "/home/breads/baguette-french-stick-french-bread/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 9,
+    "sha1": "dfd9c486eea8",
+    "status": 200
+   },
+   "slug": "bammy",
+   "title": "Bammy",
+   "url_path": "/home/breads/bammy/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 9,
+    "sha1": "c31488fe3155",
+    "status": 200
+   },
+   "slug": "bazin",
+   "title": "Bazin",
+   "url_path": "/home/breads/bazin/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 9,
+    "sha1": "e4ee4f4e657d",
+    "status": 200
+   },
+   "slug": "bhakri",
+   "title": "Bhakri",
+   "url_path": "/home/breads/bhakri/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 9,
+    "sha1": "c60db2257841",
+    "status": 200
+   },
+   "slug": "black-bread",
+   "title": "Black bread",
+   "url_path": "/home/breads/black-bread/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 9,
+    "sha1": "ffda8dcdd3ab",
+    "status": 200
+   },
+   "slug": "bolani",
+   "title": "Bolani",
+   "url_path": "/home/breads/bolani/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 22,
+    "sha1": "04c9a54797c8",
+    "status": 200
+   },
+   "slug": "locations",
+   "title": "Locations",
+   "url_path": "/home/locations/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 17,
+    "sha1": "a08443b0d9e7",
+    "status": 200
+   },
+   "slug": "new-york",
+   "title": "Hof",
+   "url_path": "/home/locations/new-york/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 14,
+    "sha1": "9496001deb99",
+    "status": 200
+   },
+   "slug": "reykjavik",
+   "title": "Reykjavik",
+   "url_path": "/home/locations/reykjavik/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 16,
+    "sha1": "94cb289cad0d",
+    "status": 200
+   },
+   "slug": "london",
+   "title": "Vik",
+   "url_path": "/home/locations/london/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 16,
+    "sha1": "0f0bbd0e653c",
+    "status": 200
+   },
+   "slug": "wellington",
+   "title": "Selfoss",
+   "url_path": "/home/locations/wellington/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 14,
+    "sha1": "8c74a5ecdbb6",
+    "status": 200
+   },
+   "slug": "hofn",
+   "title": "Höfn",
+   "url_path": "/home/locations/hofn/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 14,
+    "sha1": "aacde21886b8",
+    "status": 200
+   },
+   "slug": "akranes",
+   "title": "Akranes",
+   "url_path": "/home/locations/akranes/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 30,
+    "sha1": "122cd7a0634b",
+    "status": 200
+   },
+   "slug": "blog",
+   "title": "Blog",
+   "url_path": "/home/blog/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 16,
+    "sha1": "b33fd9315d45",
+    "status": 200
+   },
+   "slug": "wild-yeast",
+   "title": "Tracking Wild Yeast",
+   "url_path": "/home/blog/wild-yeast/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 14,
+    "sha1": "a7c6b689efd3",
+    "status": 200
+   },
+   "slug": "bread-circuses",
+   "title": "Bread and Circuses",
+   "url_path": "/home/blog/bread-circuses/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 17,
+    "sha1": "b193b09d17a4",
+    "status": 200
+   },
+   "slug": "icelandic-baking",
+   "title": "The Great Icelandic Baking Show",
+   "url_path": "/home/blog/icelandic-baking/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 15,
+    "sha1": "375db12ecbe4",
+    "status": 200
+   },
+   "slug": "joy-baking-soda",
+   "title": "The Joy of (Baking) Soda",
+   "url_path": "/home/blog/joy-baking-soda/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 17,
+    "sha1": "0ab98d70f024",
+    "status": 200
+   },
+   "slug": "sliced-bread",
+   "title": "The Greatest Thing Since Sliced Bread",
+   "url_path": "/home/blog/sliced-bread/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 15,
+    "sha1": "ce898fa2c7d2",
+    "status": 200
+   },
+   "slug": "desserts-benefits",
+   "title": "Desserts with Benefits",
+   "url_path": "/home/blog/desserts-benefits/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 15,
+    "sha1": "6ba7bf758917",
+    "status": 200
+   },
+   "slug": "gallery",
+   "title": "Gallery",
+   "url_path": "/home/gallery/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 19,
+    "sha1": "9538ef3c523e",
+    "status": 200
+   },
+   "slug": "contact-us",
+   "title": "Contact Us",
+   "url_path": "/home/contact-us/"
+  },
+  {
+   "live": true,
+   "screen": {
+    "lines": 19,
+    "sha1": "7469c2b2d33d",
+    "status": 200
+   },
+   "slug": "about",
+   "title": "About",
+   "url_path": "/home/about/"
+  }
+ ],
+ "test_d3_images_collections_tags_people_kept": {
+  "collections": [
+   "Bakeries",
+   "BreadPage Images",
+   "Other",
+   "Root"
+  ],
+  "files_missing": [],
+  "images": [
+   [
+    "Roberta Johnson",
+    "Other",
+    "original_images/roberta_johnson.jpeg"
+   ],
+   [
+    "Breads 1",
+    "Bakeries",
+    "original_images/breads1.jpg"
+   ],
+   [
+    "Breads 2",
+    "Bakeries",
+    "original_images/breads2.jpg"
+   ],
+   [
+    "Breads 3",
+    "Bakeries",
+    "original_images/breads3.jpg"
+   ],
+   [
+    "Breads 4",
+    "Bakeries",
+    "original_images/breads4.jpg"
+   ],
+   [
+    "Breads 5",
+    "Bakeries",
+    "original_images/bread5.jpg"
+   ],
+   [
+    "Breads 6",
+    "Bakeries",
+    "original_images/bread6.jpg"
+   ],
+   [
+    "Yeast",
+    "Bakeries",
+    "original_images/yeast.jpg"
+   ],
+   [
+    "Bedouins",
+    "Bakeries",
+    "original_images/Bedouins_making_bread.jpg"
+   ],
+   [
+    "Ølandshvedebrød",
+    "Bakeries",
+    "original_images/Olandshvedebrod_6082070226.jpg"
+   ],
+   [
+    "Soda Bread",
+    "Bakeries",
+    "original_images/soda_bread.jpg"
+   ],
+   [
+    "Sandwich Bread",
+    "Bakeries",
+    "original_images/sliced.jpg"
+   ],
+   [
+    "Anadama_bread",
+    "BreadPage Images",
+    "original_images/Anadama_bread_1.jpg"
+   ],
+   [
+    "Appam",
+    "BreadPage Images",
+    "original_images/Appam_served_with_Coconut_Milk_in_Tamil_Nadu.JPG"
+   ],
+   [
+    "Arepa",
+    "BreadPage Images",
+    "original_images/Arepa_asada.JPG"
+   ],
+   [
+    "Bagel",
+    "BreadPage Images",
+    "original_images/Bagel.jpg"
+   ],
+   [
+    "Baguette",
+    "BreadPage Images",
+    "original_images/Baguette_de_pain_WikiCheese_Lausanne.jpg"
+   ],
+   [
+    "Bammies",
+    "BreadPage Images",
+    "original_images/Bammies.jpg"
+   ],
+   [
+    "Bazin",
+    "BreadPage Images",
+    "original_images/Bazin.jpg"
+   ],
+   [
+    "Bunanpankatori",
+    "BreadPage Images",
+    "original_images/Bean-jam-bunanpankatori-cityjapan.JPG"
+   ],
+   [
+    "Belgian Waffle",
+    "BreadPage Images",
+    "original_images/Belgische_waffeln.jpg"
+   ],
+   [
+    "Afghan Bolani",
+    "BreadPage Images",
+    "original_images/Bolani_Afghan_bread_01.jpg"
+   ],
+   [
+    "Misc Breads",
+    "BreadPage Images",
+    "original_images/Breads_1.jpg"
+   ],
+   [
+    "Rye Bread",
+    "BreadPage Images",
+    "original_images/Sourdough_rye_with_walnuts.jpg"
+   ],
+   [
+    "Bhakri",
+    "BreadPage Images",
+    "original_images/Bhakri_1.jpg"
+   ],
+   [
+    "Sprint Crew",
+    "Other",
+    "original_images/sprint_crew.jpg"
+   ],
+   [
+    "Baking Soda",
+    "Other",
+    "original_images/bakingsoda.jpg"
+   ],
+   [
+    "Boston Cream Pie",
+    "Other",
+    "original_images/bostoncream.jpg"
+   ],
+   [
+    "Image by Ævar Guðmundsson",
+    "Root",
+    "original_images/aevar-gudmundsson-selfoss.jpg"
+   ],
+   [
+    "Image by Sverrir Thorolfsson",
+    "Root",
+    "original_images/reykjavik-sverrir-thorolfsson.jpg"
+   ],
+   [
+    "Glacier descending near Hof",
+    "Root",
+    "original_images/hof-cornell-university-filter.jpg"
+   ],
+   [
+    "Old buildings above Vik",
+    "Root",
+    "original_images/vik.jpg"
+   ],
+   [
+    "Höfn from above",
+    "Root",
+    "original_images/Hofn.jpg"
+   ],
+   [
+    "Akranes",
+    "Root",
+    "original_images/Akranes.jpg"
+   ],
+   [
+    "Muddy Waters",
+    "Other",
+    "original_images/muddy_waters_hUPkmSW.jpg"
+   ],
+   [
+    "Olivia Ava",
+    "Other",
+    "original_images/olivia_ava.jpeg"
+   ],
+   [
+    "Lightnin' Hopkins",
+    "Other",
+    "original_images/lightnin_hopkins.jpg"
+   ]
+  ],
+  "people": [
+   "Lightnin' Hopkins",
+   "Muddy Waters",
+   "Olivia Ava",
+   "Roberta Johnson"
+  ],
+  "tags": [
+   "baking",
+   "bike",
+   "dessert",
+   "economics",
+   "europe",
+   "fermentation",
+   "fire",
+   "grain",
+   "pie",
+   "pineapple",
+   "sandwich",
+   "soda",
+   "yeast"
+  ]
+ },
+ "test_d4_all_migrations_apply_on_a_new_database": {
+  "applied_of_the_four_apps_up_to_original_count": 16,
+  "pending": []
+ }
+}
