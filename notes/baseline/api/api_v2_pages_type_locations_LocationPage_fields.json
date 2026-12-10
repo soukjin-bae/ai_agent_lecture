@@ -1,0 +1,103 @@
+{
+ "items": [
+  {
+   "id": 64,
+   "meta": {
+    "alias_of": null,
+    "detail_url": "http://127.0.0.1:8000/api/v2/pages/64/",
+    "first_published_at": "2019-02-10T16:39:55.909000Z",
+    "html_url": "http://127.0.0.1:8000/locations/new-york/",
+    "locale": "en",
+    "search_description": "",
+    "seo_title": "",
+    "show_in_menus": false,
+    "slug": "new-york",
+    "type": "locations.LocationPage"
+   },
+   "title": "Hof"
+  },
+  {
+   "id": 65,
+   "meta": {
+    "alias_of": null,
+    "detail_url": "http://127.0.0.1:8000/api/v2/pages/65/",
+    "first_published_at": "2019-02-11T23:10:22.386000Z",
+    "html_url": "http://127.0.0.1:8000/locations/reykjavik/",
+    "locale": "en",
+    "search_description": "",
+    "seo_title": "",
+    "show_in_menus": false,
+    "slug": "reykjavik",
+    "type": "locations.LocationPage"
+   },
+   "title": "Reykjavik"
+  },
+  {
+   "id": 66,
+   "meta": {
+    "alias_of": null,
+    "detail_url": "http://127.0.0.1:8000/api/v2/pages/66/",
+    "first_published_at": "2019-02-11T23:13:20.488000Z",
+    "html_url": "http://127.0.0.1:8000/locations/london/",
+    "locale": "en",
+    "search_description": "",
+    "seo_title": "",
+    "show_in_menus": false,
+    "slug": "london",
+    "type": "locations.LocationPage"
+   },
+   "title": "Vik"
+  },
+  {
+   "id": 67,
+   "meta": {
+    "alias_of": null,
+    "detail_url": "http://127.0.0.1:8000/api/v2/pages/67/",
+    "first_published_at": "2019-02-11T23:15:58.149000Z",
+    "html_url": "http://127.0.0.1:8000/locations/wellington/",
+    "locale": "en",
+    "search_description": "",
+    "seo_title": "",
+    "show_in_menus": false,
+    "slug": "wellington",
+    "type": "locations.LocationPage"
+   },
+   "title": "Selfoss"
+  },
+  {
+   "id": 78,
+   "meta": {
+    "alias_of": null,
+    "detail_url": "http://127.0.0.1:8000/api/v2/pages/78/",
+    "first_published_at": "2019-02-11T23:10:22.386000Z",
+    "html_url": "http://127.0.0.1:8000/locations/hofn/",
+    "locale": "en",
+    "search_description": "",
+    "seo_title": "",
+    "show_in_menus": false,
+    "slug": "hofn",
+    "type": "locations.LocationPage"
+   },
+   "title": "Höfn"
+  },
+  {
+   "id": 79,
+   "meta": {
+    "alias_of": null,
+    "detail_url": "http://127.0.0.1:8000/api/v2/pages/79/",
+    "first_published_at": "2019-02-11T23:10:22.386000Z",
+    "html_url": "http://127.0.0.1:8000/locations/akranes/",
+    "locale": "en",
+    "search_description": "",
+    "seo_title": "",
+    "show_in_menus": false,
+    "slug": "akranes",
+    "type": "locations.LocationPage"
+   },
+   "title": "Akranes"
+  }
+ ],
+ "meta": {
+  "total_count": 6
+ }
+}

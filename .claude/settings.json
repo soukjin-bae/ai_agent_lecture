@@ -1,0 +1,56 @@
+{
+  "language": "korean",
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "Edit(/notes/**)",
+      "Bash(git status*)",
+      "PowerShell(git status*)",
+      "Bash(git diff*)",
+      "PowerShell(git diff*)",
+      "Bash(git log*)",
+      "PowerShell(git log*)",
+      "Bash(git show*)",
+      "PowerShell(git show*)",
+      "Bash(git branch*)",
+      "PowerShell(git branch*)"
+    ],
+    "ask": [
+      "Edit(/requirements/**)",
+      "Edit(/.claude/**)",
+      "Bash(*pip install*)",
+      "PowerShell(*pip install*)",
+      "Bash(*pip.exe install*)",
+      "PowerShell(*pip.exe install*)",
+      "Bash(*kituv.py*)",
+      "PowerShell(*kituv.py*)",
+      "Bash(*-m venv*)",
+      "PowerShell(*-m venv*)",
+      "Bash(*virtualenv*)",
+      "PowerShell(*virtualenv*)",
+      "Bash(uv venv*)",
+      "PowerShell(uv venv*)",
+      "Bash(uv pip*)",
+      "PowerShell(uv pip*)"
+    ],
+    "deny": [
+      "Edit(/tests/expected/**)",
+      "Bash(git push*)",
+      "PowerShell(git push*)",
+      "Bash(git reset --hard*)",
+      "PowerShell(git reset --hard*)",
+      "Bash(git clean*)",
+      "PowerShell(git clean*)",
+      "Bash(git * push*)",
+      "PowerShell(git * push*)",
+      "Bash(git * reset --hard*)",
+      "PowerShell(git * reset --hard*)",
+      "Bash(git * clean*)",
+      "PowerShell(git * clean*)",
+      "Bash(*tests/expected*)",
+      "Bash(*tests\\expected*)",
+      "PowerShell(*tests/expected*)",
+      "PowerShell(*tests\\expected*)"
+    ]
+  }
+}
